@@ -1,0 +1,42 @@
+{
+  "project": "ForestWatch",
+  "comparison": "2021 U-Net prediction vs 2022 U-Net prediction",
+  "filter": {
+    "connectivity": 8,
+    "minimum_component_pixels": 25,
+    "minimum_component_area_ha_approx": 0.24439141102600842,
+    "pixel_area_m2_approx": 97.75656441040337,
+    "area_method": "Geodesic area of a representative pixel near the AOI centre"
+  },
+  "candidate_loss_before_filter": {
+    "pixels": 232557,
+    "area_ha_approx": 2273.397334959018
+  },
+  "candidate_gain_before_filter": {
+    "pixels": 217874,
+    "area_ha_approx": 2129.8613714352223
+  },
+  "candidate_loss_after_filter": {
+    "pixels": 181086,
+    "area_ha_approx": 1770.2345222822305
+  },
+  "candidate_gain_after_filter": {
+    "pixels": 125714,
+    "area_ha_approx": 1228.936873828945
+  },
+  "retained_loss_patches": 1123,
+  "retained_gain_patches": 1422,
+  "outputs": {
+    "filtered_loss_geotiff": "/content/drive/MyDrive/ForestWatch/change_detection_v2/candidate_forest_loss_min25px.tif",
+    "filtered_gain_geotiff": "/content/drive/MyDrive/ForestWatch/change_detection_v2/candidate_forest_gain_min25px.tif",
+    "patch_statistics_csv": "/content/drive/MyDrive/ForestWatch/change_detection_v2/forest_change_patches.csv",
+    "preview_png": "/content/drive/MyDrive/ForestWatch/change_detection_v2/filtered_change_preview.png"
+  },
+  "limitations": [
+    "Candidate change is not independently verified deforestation or forest recovery.",
+    "Both years are U-Net predictions; 2021 predictions are not an independent baseline.",
+    "The U-Net was trained using WorldCover-derived weak labels.",
+    "Connected-component filtering removes small patches but does not establish that retained patches are real.",
+    "Seasonality, residual cloud, registration differences and classification error may create apparent change."
+  ]
+}
