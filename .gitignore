@@ -1,0 +1,30 @@
+
+# Satellite and geospatial rasters
+*.tif
+*.tiff
+*.vrt
+
+# Training data
+*.npz
+*.npy
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Notebook temporary files
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Logs
+*.log
