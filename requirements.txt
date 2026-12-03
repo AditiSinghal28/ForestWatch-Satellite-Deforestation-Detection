@@ -1,0 +1,9 @@
+streamlit>=1.32
+rasterio>=1.3
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+Pillow>=10.0
+folium>=0.15
+streamlit-folium>=0.20
+pyproj>=3.6
